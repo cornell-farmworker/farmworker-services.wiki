@@ -12,6 +12,7 @@ The "categories" sheet shouldn't need any updates unless you want to rename or r
 The "services" sheet is more likely to received periodic updates.  Whenever changes are made, the following process can be used to update the site.
 
 Save the data as a .csv file on our local computer:
+  - Make sure the spreadsheet is sorted by id (ascending) -- this will make it easier to track changes
   - Select the "services" sheet
   - File menu > Download > Comma-separated values (.csv, current sheet)
   - Save to your computer as `services.csv`
