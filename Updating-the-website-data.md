@@ -1,7 +1,7 @@
 # How to update the farmworker-services data
 
 The data is currently stored and edited in this Google spreadsheet:
-https://docs.google.com/spreadsheets/d/1jvB8DCndQKmR4JwCcw-SoKr6XnBLefNf3ueYfvMbDIQ/edit?usp=sharing
+https://docs.google.com/spreadsheets/d/1KJyMT4qq5FTVh4kpHVz3eXegPYefD4VqI-70AInZzgs/edit?usp=sharing
 
 Edit access is limited to those who have been granted "editor" status.
 
