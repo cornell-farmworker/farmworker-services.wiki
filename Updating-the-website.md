@@ -13,7 +13,6 @@ From the [Google spreadsheet](https://docs.google.com/spreadsheets/d/1KJyMT4qq5F
 # Fork the repo
 
 Fork a copy of the github repo to our personal account (if you have not already done so):
-- Log in to Github.com
 - Go to https://github.com/cornell-farmworker/farmworker-services
 - Click the "Fork" button (top right) and select your personal account as the owner
 - From your newly-created repo, click "Settings"
