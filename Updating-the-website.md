@@ -52,7 +52,7 @@ Give it a minute or so, then reload the webpage that has your copy of the websit
 
 If the site loads but does not display the data points, then there is an error in the sheet.  Check that all rows have a unique id number, and all rows have a number in both the `latitude` and `longitude` column.  If there is no physical location (for example, a phone hotline), enter zero in those columns.
 
-# Make a pull request (PR) to update the main website
+# Make a pull request
 
 Once you are sure that the changes to your copy of the website is working as intended, you'll want to move your changes to the main website.  Rather than "pushing" your changes, you'll request that your changes get "pulled" into the main site.
 
@@ -65,11 +65,21 @@ Once you are sure that the changes to your copy of the website is working as int
 
 One the pull request is created, other editors may be automatically notified, and can review and approve your request.  Any open pull requests will also appear under the "Pull requests" tab at the top of the page.
 
-# Approving a pull request (PR)
+# Approving a pull request
 
-Many projects follow a convention that someone other than the creator of the pull request should approve the PR.  It can help to have another set of eyes to make sure that the changes look good.  However, for trivial changes or quick updates, sometimes people do approve their own PRs and it is not a problem.
+Many projects follow a convention that someone other than the creator of the pull request should approve the pull request.  It can help to have another set of eyes to make sure that the changes look good.  However, for trivial changes or quick updates, sometimes people do approve their own requests and it is not a problem.
 
-To approve a PR:
+To approve a pull request:
 
 * Go to https://github.com/cornell-farmworker/farmworker-services/pulls
-* 
+* Select the pull request
+* Review the changes -- you can click "Files changed" near the top to see exactly what parts of what files were changed
+* If the changes look good, go back to the "Conversation" tab near the top
+* Click "Squash and merge" ("squash" means that even if the pull request contains multiple changes that were committed separately, we'll treat them all as a single change for purposes of version history)
+* You can update the comment and description if desired, or just accept as is
+* Click "Confirm squash and merge"
+
+After a 1-2 minutes, the public website should reflect the changes:
+https://cornell-farmworker.github.io/farmworker-services/
+
+If at first you don't see the changes, be patient and reload the page periodically.
