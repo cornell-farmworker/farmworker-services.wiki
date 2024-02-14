@@ -1,12 +1,3 @@
-The farmworker services data for the public website is currently stored and edited in this Google spreadsheet:
-https://docs.google.com/spreadsheets/d/1KJyMT4qq5FTVh4kpHVz3eXegPYefD4VqI-70AInZzgs/edit?usp=sharing
-
-The spreadsheet is viewable by anyone with the link, but can only be edited by those who have been granted "editor" status.
-
-The "services" sheet contains information on each of the farmworker services listed on the public website.  This is the sheet that you most like want to edit to make corrections or other changes.
-
-The "categories" sheet shouldn't need any updates unless you want to rename or reorder any of the categories or subcategories that are shown on the site.  Note that if anything is renamed in the "categories" sheet, the corresponding values in the "services" sheet will also need to be updated to match.
-
 The spreadsheet is the "database of record" for the Farmworker Services project.  After a change is made to the spreadsheet, the data needs to be downloaded as a CSV file and then added to the farmworker-services repository on GitHub in order to update the website.  Since certain changes to the spreadsheet have the potential to break the website (for example, inadvertently deleting a column), it is a good idea to preview the changes in your own copy of the repo/website first, and only update the main repo/website once those changes have been deemed to be okay.
 
 Below is the process that should be followed to update the public site.
