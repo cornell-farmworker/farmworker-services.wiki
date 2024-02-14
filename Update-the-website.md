@@ -10,10 +10,11 @@ From the [Google spreadsheet](https://docs.google.com/spreadsheets/d/1KJyMT4qq5F
 - File menu > Download > Comma-separated values (.csv, current sheet)
 - Save to your computer as `services.csv` (beware that Google Spreadsheets will default to saving it with a longer filename)
 
+***
 > [!IMPORTANT]
 > The following instructions assume you have already made a fork of the repo under your personal account.  
 > If you have not yet done so, see the instructions to [Make your own copy of the repo](Make-your-own-copy-of-the-repo)
-
+***
 
 # Update your copy of the repo
 
