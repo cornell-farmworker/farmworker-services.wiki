@@ -10,17 +10,9 @@ From the [Google spreadsheet](https://docs.google.com/spreadsheets/d/1KJyMT4qq5F
 - File menu > Download > Comma-separated values (.csv, current sheet)
 - Save to your computer as `services.csv` (beware that Google Spreadsheets will default to saving it with a longer filename)
 
-# Fork the repo
+[!NOTE]  
+The following instructions assume you have already made a fork of the repo under your personal account.  If you have not yet done so, see the instructions to [Make your own copy of the repo](Make-your-own-copy-of-the-repo)
 
-Fork a copy of the github repo to our personal account (if you have not already done so):
-- Go to https://github.com/cornell-farmworker/farmworker-services
-- Click the "Fork" button (top right) and select your personal account as the owner
-- From your newly-created repo, click "Settings"
-- Click "Pages" in the options on the left
-- Under "Branch", change "None" to "main" and click "Save" (do NOT set a theme!)
-- Wait 1-2 minutes for the site to be published 
-- Reload the page periodically until it says "Your site is live at ..." near the top
-- Open the URL in a new tab -- it should look identical to the public website, but notice that the URL starts with your GitHub username
 
 # Update your copy of the repo
 
