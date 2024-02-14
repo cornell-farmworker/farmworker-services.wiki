@@ -10,7 +10,7 @@ First, save the data as a .csv file on your local computer:
 - File menu > Download > Comma-separated values (.csv, current sheet)
 - Save to your computer as `services.csv` (beware that Google Spreadsheets will default to saving it with a longer filename)
 
-# Fork the repo (if you haven't already)
+# Fork the repo
 
 Fork a copy of the github repo to our personal account (if you have not already done so):
 - Log in to Github.com
