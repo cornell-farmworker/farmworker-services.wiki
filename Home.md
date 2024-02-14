@@ -1,7 +1,8 @@
 Welcome to the farmworker-services wiki!
 
-* [Updating the spreadsheet](Updating-the-spreadsheet)
-* [Updating the website](Updating-the-website)
+* [Make your own copy of the repo](Make-your-own-copy-of-the-repo)
+* [Update the spreadsheet](Update-the-spreadsheet)
+* [Update the website](Update-the-website)
 
 The pages above provide details on the update process.  Below is a diagram of the general workflow.
 
