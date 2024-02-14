@@ -46,7 +46,7 @@ If the site loads but does not display the data points, then there is an error i
 
 Once you are sure that the changes to your copy of the website is working as intended, you'll want to move your changes to the main website.  Rather than "pushing" your changes, you'll request that your changes get "pulled" into the main site.
 
-- Go to the main page of the repo under your account -- the url will be github.com/{username}/farmworker-services (where {username} is your username)
+- Go to the main page of the repo under your account -- the url will be `https://github.com/{username}/farmworker-services` (where `{username}` is your username)
 - Near the top of the page it should say something like "This branch is X commits ahead of cornell-farmworker..."
 - Click the "Contribute" button to the right of that message, then click the "Open pull request" button
 - You'll see a summary of the changes.  If it looks correct, click the "Create pull request" button
