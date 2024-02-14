@@ -4,7 +4,7 @@ Below is the process that should be followed to update the public site.
 
 # Save services.csv
 
-First, save the data as a .csv file on your local computer:
+From the [Google spreadsheet](https://docs.google.com/spreadsheets/d/1KJyMT4qq5FTVh4kpHVz3eXegPYefD4VqI-70AInZzgs/edit?usp=sharing), save the "services" sheet of the spreadsheet as a .csv file on your local computer:
 - Select the "services" sheet
 - Make sure the spreadsheet is sorted by id (ascending) -- it's okay to temporarily sort it by another column for editing, but it should always be resorted by id before exporting, as this will make it easier for GitHub to track changes
 - File menu > Download > Comma-separated values (.csv, current sheet)
