@@ -25,7 +25,7 @@ Fork a copy of the github repo to our personal account (if you have not already 
 # Update your copy of the repo
 
 Now you need to update the `services.csv` file in your copy of the repo:
-- Go to the main page of the repo under your account -- the url will be github.com/{username}/farmworker-services (where {username} is your username)
+- Go to the main page of the repo under your account -- the url will be `https://github.com/{username}/farmworker-services` (where `{username}` is your username)
 - Click the "data" folder -- this folder should contain the old `services.csv` file
 - Click the "Add file" button at top right and select "Upload files"
 - In your computer's file browser, go to the folder where you saved the `services.csv` file
