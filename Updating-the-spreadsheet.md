@@ -21,6 +21,12 @@ To add a new service:
 * Use one of the blank rows at the bottom of the spreadsheet, or add new rows if needed.
 * Add an `id` that is one larger than the last `id` in the sheet.
 * Add all the information that is available.
+* To find the `longitude` and `latitude` coordinates for an address, use the "geocoding" sheet:
+  * Copy/paste or enter the address information into the geocoding sheet
+  * The longitude and latitude values should appear within a few seconds
+  * Copy the two cells containing the coordinates
+  * Go back to the `services` sheet, go to the `longitude` cell for the new service
+  * Right-click > Paste special > Values only
 
 
 # Deleting services
