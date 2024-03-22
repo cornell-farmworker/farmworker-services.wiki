@@ -18,8 +18,13 @@ From the [Google spreadsheet](https://docs.google.com/spreadsheets/d/1KJyMT4qq5F
 
 # Update your copy of the repo
 
-Now you need to update the `services.csv` file in your copy of the repo:
+First, make sure that your fork is up-to-date.
 - Go to the main page of the repo under your account -- the url will be `https://github.com/{username}/farmworker-services` (where `{username}` is your username)
+- Look for a message (just above the list of files) that may say something like "This branch is 1 commit behind `cornell-farmwork/farmworker-services:main`"
+- If it says you are behind, then click the "Sync fork" button, then click "Update branch"
+- (If it says you are ahead, that is fine.)
+
+Now you need to update the `services.csv` file in your copy of the repo:
 - Click the "data" folder -- this folder should contain the old `services.csv` file
 - Click the "Add file" button at top right and select "Upload files"
 - In your computer's file browser, go to the folder where you saved the `services.csv` file
