@@ -41,6 +41,6 @@ When making edits to the data:
 * Be careful!  Only change what you mean to change.
 * Beware copying and pasting text from a website!  Always paste as plain text to avoid ending up with a mix of fonts, sizes, and colors in the spreadsheet.  So, rather than typing CTRL-V, right-click the cell and Paste Special > Values only
 * Avoid leading and trailing spaces (which often happens when copy/pasting)
-* Use consistent capitalization, especially in the category and subcategory values.
+* Use consistent capitalization, especially in the category and subcategory values.  Capitalize the first letter only, for example "Affordable housing".
 * Some columns have English and Spanish versions.  For example, `hours-en` (English) and `hours-es` (Español)
 * Be very careful when using search-and-replace to make bulk changes in the spreadsheet, and review each change.
